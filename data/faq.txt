@@ -1,0 +1,8 @@
+Q: What is FastAPI?
+FastAPI is a modern, fast Python web framework for building APIs.
+
+Q: What is RAG?
+RAG stands for Retrieval Augmented Generation. It combines retrieval with LLMs.
+
+Q: What is an embedding?
+An embedding is a numerical representation of text.
